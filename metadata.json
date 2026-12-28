@@ -1,0 +1,6 @@
+{
+  "name": "S K'more Foods",
+  "description": "Local food establishment at 36 Kowie Street, Stilfontein, serving Stilfontein and Klerksdorp Monday to Saturday from 09:00 to 20:00.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
